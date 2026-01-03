@@ -10,14 +10,14 @@ This is my personal portfolio website created as part of my coursework at IIT Ma
 
 - 📧 Contact information display
 - 🎨 Clean and minimalist design
-- 📱 Responsive meta tags for mobile compatibility
+- 📱 Responsive viewport meta tag configured
 - ⚡ Lightweight and fast loading
 - 🌐 Cross-browser compatible
 
 ## 🛠️ Technologies Used
 
-- **HTML5** - Semantic markup
-- **Meta Tags** - For responsive design and browser compatibility
+- **HTML5** - Basic HTML structure
+- **Meta Tags** - For viewport configuration and browser compatibility
 
 ## 🚀 Getting Started
 
@@ -63,7 +63,7 @@ To view this portfolio, you only need a modern web browser such as:
 
 ```
 my-portfolio/
-├── index.html          # Main HTML file with portfolio content
+├── index.html          # Main HTML file with contact information
 └── README.md          # Project documentation (you are here!)
 ```
 
